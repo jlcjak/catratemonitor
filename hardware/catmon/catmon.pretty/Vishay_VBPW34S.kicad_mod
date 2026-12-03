@@ -1,0 +1,89 @@
+(footprint "Vishay_VBPW34S"
+	(version 20241229)
+	(generator "catmon_gen")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Vishay VBPW34S SMD PIN photodiode (gullwing), 4.4x3.9x1.2 mm body, pad 1 = cathode, pad 2 = anode, land per datasheet doc 81128")
+	(tags "photodiode VBPW34S")
+	(property "Reference" "REF**"
+		(at 0 -3.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Vishay_VBPW34S"
+		(at 0 3.15 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.2 -1.95)
+		(end 2.2 1.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_rect
+		(start -4.7 -2.2)
+		(end 4.7 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.4 -2.1)
+		(end 2.4 -2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.4 2.1)
+		(end 2.4 2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.6 -2.1)
+		(end 2.6 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(pad "1" smd roundrect
+		(at 3.575 0)
+		(size 1.75 1.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+	)
+	(pad "2" smd roundrect
+		(at -3.575 0)
+		(size 1.75 1.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,14 @@
+# KiCad local state, backups and caches
+*.kicad_prl
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.lck
+fp-info-cache
+# FreeCAD backups and generated build output
+*.FCBak
+*.fab.json
+mech/build/
+__pycache__/
+*.pyc
+.DS_Store
