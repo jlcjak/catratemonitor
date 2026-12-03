@@ -63,20 +63,4 @@ The Waveshare module uses a JST PH 8-pin header. Use an SH-to-PH harness and mat
 
 ## Enclosure and assembly
 
-| Part | Material / spec | Qty |
-|---|---|---|
-| Base | Opaque black (MJF PA12 or FDM) | 1 |
-| Lid | Light-coloured FDM / MJF (status LED shows through) | 1 |
-| Optical windows | Clear casting epoxy, cast into the base | 3 |
-| Gasket | 0.5 mm black closed-cell foam, cut from template | 1 |
-| PCB screws | M2 × 6 countersunk + M2 nut | 3 |
-| Display screws | M2.5 × 4 pan-head, thread-forming | 4 |
-| Display harness | JST SH SHR-08V-S ↔ JST PH PHR-8, 8-wire | 1 |
-| Battery lead | JST SH SHR-02V-S | 1 |
-
-1. Tape over the outer faces of the three window apertures. Fill them from the inside with clear epoxy up to the ledges, then cure and remove the tape.
-2. Fit the foam gasket in the PCB-side recess, including both internal dividers. These separate the LEDs from the photodiodes.
-3. Mount the PCB in the base with the 3 × M2 screws.
-4. Mount the display in the lid with the 4 × M2.5 screws, then connect the harness to J3.
-5. Fix the battery under the display with foam tape, then connect it to J2. Check polarity first.
-6. Set the lid about 12° CCW from its closed position, lower it, and turn it CW to engage the bayonet.
+See [assembly.md](assembly.md) for the buying list, printing and step-by-step assembly.

@@ -15,13 +15,15 @@ An ESP32-C3-MINI-1 module runs the device and handles BLE. It shares one SPI bus
 
 Power comes from a small 1S LiPo, charged over USB-C by a TP4054. A slide switch turns the device on and off. The board is a 56 mm circle with four layers, and the case is a two-piece 3D print: a black base and a light-coloured lid that twists on with a bayonet.
 
-Full specifications, the circuit breakdown, pin maps, the display connector pinout and the assembly steps are in [docs/hardware.md](docs/hardware.md).
+**[How to make it](docs/assembly.md)**: the buying list, printing and step-by-step assembly, with renders of each step.
+
+Full specifications, the circuit breakdown, pin maps and the display connector pinout are in [docs/hardware.md](docs/hardware.md).
 
 ## Repository
 
 - `hardware/catmon/` holds the KiCad 10 project: schematic, PCB, design rules and the project's own symbols and footprints. It opens without any external libraries.
 - `mech/` holds the enclosure as FreeCAD models and STEP files (base, lid, optical windows, gasket template), along with a STEP of the board and the full assembly. The case is parametric: change `catmon_params.py` and run `catmon_base.py` / `catmon_lid.py` in FreeCAD to regenerate the parts.
-- `docs/` holds the hardware reference and the renders.
+- `docs/` holds the assembly guide, the hardware reference, the parts list (`bom.csv`) and the renders.
 
 ## Status
 
