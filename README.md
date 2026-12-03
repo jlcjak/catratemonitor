@@ -1,4 +1,4 @@
-# CatMon
+# catratemonitor
 
 CatMon is a small round pod that measures a cat's heart rate while the cat sleeps. Rest it on the cat's belly or flank and it reads the pulse optically through the fur. The current BPM shows on an e-paper display on top and is sent to a phone over Bluetooth LE.
 
