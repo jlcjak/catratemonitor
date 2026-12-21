@@ -1,5 +1,7 @@
 # How to make it
 
+**Prototype revision notice.** The current PCB places J3 on the southeast side and SW1 at the east edge, y=0. The printed case and illustrated cable path require a switch-slot and cable-corridor refit before printing. Test the board with a current-limited battery simulator before attaching a real LiPo.
+
 This guide covers building one CatMon from bought and printed parts: the parts to order, the printing, and the assembly, step by step.
 
 ![Exploded view of every part](assembly/01_exploded.jpg)
@@ -138,11 +140,11 @@ Check the order against the labels printed on the Waveshare module, not against 
 
 ## 8. Connect
 
-Put the lid subassembly next to the base as shown. Plug the display cable into the display's PH header and into J3, then plug the battery into J2. Both JST SH plugs only fit one way round. Push them straight in until they click, and don't pull on the wires to remove them.
+Put the lid subassembly next to the base as shown. Plug the display cable into the display's PH header and into J3, then plug the battery into J2. Both JST SH plugs are keyed. Verify the battery harness polarity with a multimeter before connecting it, and connect the battery before USB. Push them straight in until they click, and don't pull on the wires to remove them.
 
 ![Display cable and battery connected](assembly/12_wiring.jpg)
 
-**Test before closing.** Slide SW1 on. The display should update once firmware is loaded. Plug in USB-C: the red charge LED lights while the battery charges.
+**Test before closing.** Slide SW1 on. After firmware is loaded, allow 15–20 seconds for a display update and at least 180 seconds between refreshes. Plug in USB-C: the red charge LED lights while the battery charges.
 
 To flash firmware, hold SW2 (BOOT) while you plug in USB or switch on. The ESP32-C3 then starts in its USB bootloader. With the case closed, you can reach SW2 through the small hole in the lid with a pin.
 

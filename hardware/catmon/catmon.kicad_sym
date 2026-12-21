@@ -6135,7 +6135,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
+		(property "Footprint" "catmon:JST_SH_SM02B-SRSS-TB_1x02_MechanicalTabs"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6214,24 +6214,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -10.16 90)
-				(length 2.54)
-				(name "MP"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "MP"
 					(effects
 						(font
 							(size 1.27 1.27)

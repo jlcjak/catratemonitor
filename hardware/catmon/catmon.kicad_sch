@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20261025)
+	(version 20261130)
 	(generator "eeschema")
 	(generator_version "10.99")
 	(uuid "0ec358d1-36b2-4df2-9c20-40717f36c5e7")
@@ -1418,6 +1418,320 @@
 				)
 			)
 			(symbol "AO3401A_2_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AO3401A_3"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3401A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "P-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3401A_3_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3401A_3_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -3054,6 +3368,160 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "R_Small_US_4"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_US_4_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TestPoint_1"
 			(pin_numbers
 				(hide yes)
@@ -4357,7 +4825,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
+			(property "Footprint" "catmon:JST_SH_SM02B-SRSS-TB_1x02_MechanicalTabs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4444,24 +4912,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "MP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10357,7 +10807,7 @@
 		)
 		(uuid "0969b6c7-5110-4977-89d7-e6a44599604e")
 	)
-	(text "Charge ~147 mA (R3 6.8k). D1 on while charging. Q3 switches the battery load;\nSW1 only drives its gate (4 uA). ON = slider to pin-3 end: SW_GATE = GND, Q3 on.\nOFF: SW_GATE = VBAT, Q3 off; R20 1M holds Q3 off mid-travel. SW1 OFF + no USB: hard off.\nSW1 OFF + USB: runs from USB, battery charges. No USB, SW1 ON: Q1 on, VSYS = battery.\nUSB present: Q1 off (gate = VBUS, R5 10k), VSYS = VBUS - Vf(D2) (~4.7 V).\nQ2 = reverse-battery P-FET, gate to GND (R19): body diode battery -> VBAT, channel carries charge current."
+	(text "Charge nominal 147 mA (R3 6.8k); D1 on while charging.\nSW1 ON: Q3 on. OFF: Q3 off; R20 47k holds gate high.\nUSB present: Q1 off, VSYS = VBUS - Vf(D2), charge enabled.\nQ2/Q4/R19/R21: reverse battery protection (ADI AN171 Fig. 7).\nJ2.1 = BAT-, J2.2 = BAT+. Connect verified pack before USB.\nIf a correct pack fails to connect, cycle USB power."
 		(exclude_from_sim no)
 		(at 104.14 92.71 0)
 		(effects
@@ -10545,6 +10995,12 @@
 		(uuid "0c4e6963-c75f-4f2a-8bf9-3b5f8a6b733a")
 	)
 	(junction
+		(at 218.44 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ecf8574-85e8-4707-af1a-761029413c02")
+	)
+	(junction
 		(at 81.28 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10557,6 +11013,18 @@
 		(uuid "16b9fcde-6157-4d7c-8d55-4bba5a9dfd85")
 	)
 	(junction
+		(at 190.5 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f94bebf-dad5-56a5-b1ba-67361d794fef")
+	)
+	(junction
+		(at 196.85 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2719dcfb-a4b0-4375-be5e-961c47e485ae")
+	)
+	(junction
 		(at 203.2 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10567,6 +11035,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ea7516a-b1ae-4be3-903a-fc8f33a83d2e")
+	)
+	(junction
+		(at 185.42 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a9d685c-a27e-4cf6-b933-b497f9d349ff")
 	)
 	(junction
 		(at 332.74 78.74)
@@ -10585,6 +11059,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4968c9ee-b27e-4da3-8c31-37de421c2372")
+	)
+	(junction
+		(at 309.88 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50214e8f-73a8-582f-bb1e-9c555fad44ef")
 	)
 	(junction
 		(at 276.86 162.56)
@@ -10779,6 +11259,18 @@
 		(uuid "c97a0b9d-0ecc-427b-9c04-76bee572ef38")
 	)
 	(junction
+		(at 205.74 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cafa2dc5-f898-45a5-83fb-fb583ae62426")
+	)
+	(junction
+		(at 299.72 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd862a54-782a-55e0-86fd-281992db88f6")
+	)
+	(junction
 		(at 170.18 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10845,10 +11337,6 @@
 	(no_connect
 		(at 40.64 60.96)
 		(uuid "6d13c3e2-a779-41d4-a4f2-ca5c4aa4c393")
-	)
-	(no_connect
-		(at 233.68 58.42)
-		(uuid "85c21de4-73a3-4e2d-8414-716d0bb5ea31")
 	)
 	(no_connect
 		(at 40.64 58.42)
@@ -10926,6 +11414,16 @@
 			(type default)
 		)
 		(uuid "0a94590f-3868-4e61-8e9f-6ac2c154194b")
+	)
+	(wire
+		(pts
+			(xy 208.28 34.29) (xy 218.44 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ec972e0-6910-4ea2-a115-1c2fab76662e")
 	)
 	(wire
 		(pts
@@ -11236,6 +11734,16 @@
 			(color 130 0 170 1)
 		)
 		(uuid "340950b0-1801-4a6b-b5e2-bfb3adf6bb27")
+	)
+	(wire
+		(pts
+			(xy 190.5 59.69) (xy 190.5 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "346393bf-55d0-468a-aaff-d653a8c4a197")
 	)
 	(wire
 		(pts
@@ -11664,6 +12172,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 67.31) (xy 203.2 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6459504d-738c-4d9c-9ac1-483b86f890c7")
+	)
+	(wire
+		(pts
 			(xy 63.5 190.5) (xy 83.82 190.5)
 		)
 		(stroke
@@ -11704,6 +12222,16 @@
 			(color 160 0 0 1)
 		)
 		(uuid "69754bf8-69f0-4144-886a-0aa82af1b961")
+	)
+	(wire
+		(pts
+			(xy 203.2 53.34) (xy 205.74 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698d5fe5-7663-4e87-8061-b1df499364c8")
 	)
 	(wire
 		(pts
@@ -12308,6 +12836,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 67.31) (xy 185.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8eb2fb8-89b3-4afc-a1a4-fe16fcd1a049")
+	)
+	(wire
+		(pts
 			(xy 332.74 43.18) (xy 340.36 43.18)
 		)
 		(stroke
@@ -12337,6 +12875,16 @@
 			(color 0 70 220 1)
 		)
 		(uuid "ccbb8907-0834-4cfe-92a4-d7768388b6f8")
+	)
+	(wire
+		(pts
+			(xy 196.85 34.29) (xy 196.85 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde99dd8-e499-4f8d-b502-2d4733f5f71a")
 	)
 	(wire
 		(pts
@@ -12458,6 +13006,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 67.31) (xy 203.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9786f7-60b7-40ba-a81d-e418fc85d164")
+	)
+	(wire
+		(pts
 			(xy 383.54 162.56) (xy 378.46 162.56)
 		)
 		(stroke
@@ -12499,6 +13057,16 @@
 			(color 210 0 150 1)
 		)
 		(uuid "e47cbc2a-1345-489c-9afb-503b9837ebb6")
+	)
+	(wire
+		(pts
+			(xy 218.44 34.29) (xy 218.44 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e548177a-b20d-4142-8c65-fbed60c1e3d4")
 	)
 	(wire
 		(pts
@@ -12632,6 +13200,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 34.29) (xy 196.85 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9b82b5f-c82c-4845-8cc3-7d10ecaf5339")
+	)
+	(wire
+		(pts
 			(xy 292.1 78.74) (xy 297.18 78.74)
 		)
 		(stroke
@@ -12748,6 +13326,16 @@
 			(justify right bottom)
 		)
 		(uuid "21bd6da3-b675-4bbb-b423-fbce930d85c1")
+	)
+	(label "VBAT_CONN"
+		(at 190.5 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2615fda8-9d66-4e63-9623-5e00bca97ac0")
 	)
 	(label "EPD_RST"
 		(at 119.38 185.42 0)
@@ -14519,6 +15107,92 @@
 			(project "catmon"
 				(path "/0ec358d1-36b2-4df2-9c20-40717f36c5e7"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "AO3401A_3")
+		(lib_id "catmon:AO3401A")
+		(at 190.5 64.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e7a6410-05db-473d-8c29-94b656ed29cc")
+		(property "Reference" "Q4"
+			(at 186.69 71.12 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 195.58 71.12 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AO3401A.pdf"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Description" "Reverse-battery detector, pulls Q2 gate to source on reversed cell"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Alpha & Omega"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "AO3401A"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC" "C15127"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "2474c07e-6d9d-4bf3-b4a2-5ddb5907783e")
+		)
+		(pin "2"
+			(uuid "b0d9440b-3db5-477c-8944-c8fcf7c4be41")
+		)
+		(pin "3"
+			(uuid "e5d492b8-61fe-4079-b825-a80bac738313")
+		)
+		(instances
+			(project "catmon"
+				(path "/0ec358d1-36b2-4df2-9c20-40717f36c5e7"
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -16385,18 +17059,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "SM08B-SRSS-TB(LF)(SN)"
 			(at 391.16 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C160407"
 			(at 391.16 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "8"
 			(uuid "9a335dfd-f1ff-4887-82a4-424b02931f02")
@@ -20837,7 +21526,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "catmon:C_0402_1005Metric_CatMon"
 			(at 325.12 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -22107,7 +22796,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "catmon:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 30.48 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -23977,25 +24666,23 @@
 		(dnp no)
 		(uuid "b890fdce-9170-432a-b3c0-c6f78004fd02")
 		(property "Reference" "Q2"
-			(at 203.835 54.61 90)
+			(at 201.93 39.37 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 203.835 57.15 90)
+			(at 210.82 39.37 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -24740,6 +25427,94 @@
 			(project "catmon"
 				(path "/0ec358d1-36b2-4df2-9c20-40717f36c5e7"
 					(reference "#PWR009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R_Small_US_4")
+		(lib_id "catmon:R_Small_US")
+		(at 205.74 34.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7089e44-2d78-4911-b7d1-89e897a8ff76")
+		(property "Reference" "R21"
+			(at 201.93 30.48 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 209.55 30.48 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% bleed from VBAT to VBAT_CONN for charger-safe reverse battery protection"
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC" "C25741"
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "81048a87-0295-4044-a490-b8c71e55bae8")
+		)
+		(pin "2"
+			(uuid "718a8c50-f6aa-4199-83cf-751a1eb2602a")
+		)
+		(instances
+			(project "catmon"
+				(path "/0ec358d1-36b2-4df2-9c20-40717f36c5e7"
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -26078,24 +26853,44 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "CL05A105KA5NQNC"
 			(at 386.08 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C52923"
 			(at 386.08 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Voltage" "25V"
 			(at 386.08 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4814e27d-0ad9-4e38-8962-09fe10d10fde")
@@ -26298,18 +27093,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0402WGF1002TCE"
 			(at 358.14 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C25744"
 			(at 358.14 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "e7cae96a-cccc-4f4c-abf9-7b74c2ac2b8d")
@@ -27601,7 +28411,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal"
+		(property "Footprint" "catmon:JST_SH_SM02B-SRSS-TB_1x02_MechanicalTabs"
 			(at 233.68 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -27667,14 +28477,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "04838182-a777-462d-9b06-4885c84a624c")
-		)
 		(pin "1"
-			(uuid "9a33ee5f-2124-490a-9655-71294fb02898")
+			(uuid "11fbdf8b-8c0c-4844-a5fe-db4548b64fba")
 		)
-		(pin "MP"
-			(uuid "2b4cf89f-a38a-44ca-8192-4aa96e0b9640")
+		(pin "2"
+			(uuid "107544ec-dd98-47b2-9d25-f081eec227a8")
 		)
 		(instances
 			(project "catmon"

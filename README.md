@@ -23,7 +23,7 @@ Full specifications, the circuit breakdown, pin maps and the display connector p
 
 ## Repository
 
-- `hardware/catmon/` holds the KiCad 10 project: schematic, PCB, design rules and the project's own symbols and footprints. It opens without any external libraries.
+- `hardware/catmon/` holds the KiCad 10.99.0-bp.17.3 project: schematic, PCB, design rules and the project's own symbols and footprints. It includes the project-specific symbols and footprints. Standard KiCad libraries are also required. The reviewed PCB and assembly exports are in [`hardware/catmon/fabrication/`](hardware/catmon/fabrication/).
 - `mech/` holds the enclosure as FreeCAD models and STEP files (base, lid, optical windows, gasket template), along with a STEP of the board and the full assembly. The case is parametric: change `catmon_params.py` and run `catmon_base.py` / `catmon_lid.py` in FreeCAD to regenerate the parts.
 - `docs/` holds the assembly guide, the hardware reference, the parts list (`bom.csv`) and the renders.
 

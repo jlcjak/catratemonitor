@@ -23,7 +23,7 @@
 | U1 | USBLC6-2SC6 | USB D+/D− ESD |
 | D9 | SMF5.0A | VBUS TVS |
 | U2 | TP4054 | Li-ion linear charger |
-| Q1–Q3 | AO3401A | Battery reverse protection, USB/battery power path, switched supply |
+| Q1–Q4 | AO3401A | USB/battery power path, switched supply and charger-safe reverse-battery protection (Q2/Q4, R19/R21) |
 | SW1 | Alps SSSS811101 | Power slide switch (drives P-FET gate) |
 | U3 | RT9080-33 | 3.3 V LDO (MCU, display) |
 | U4 | LP5907-1.8 | 1.8 V LDO (AFE) |
@@ -64,3 +64,12 @@ The Waveshare module uses a JST PH 8-pin header. Use an SH-to-PH harness and mat
 ## Enclosure and assembly
 
 See [assembly.md](assembly.md) for the buying list, printing and step-by-step assembly.
+
+## Prototype verification
+
+The December 2026 board revision passes KiCad ERC and DRC (zero errors, warnings, unconnected pads or schematic parity findings). The fabrication archive has exact Gerber connectivity across 64 nets and the assembly files contain 65 placements (60 top, 5 bottom).
+
+- Use a protected 1S 4.2 V LiPo with polarity verified at J2. Attach the pack before USB, and cycle USB if a deeply depleted pack fails to connect. Bench-test charging, reverse polarity and cutoff with a current-limited battery simulator first.
+- Begin with IR current approximately 54 mA per LED pending repetitive-pulse qualification and enforce the loaded-cell cutoff at 3.5 V. Poll the optical FIFO at least every 50 ms. Refresh the e-paper screen no more often than every 180 s.
+- Verify USB enumeration in both connector orientations and EMI performance on the prototype. The full-speed data traces are continuous, but differential impedance has not been validated.
+- J3 is east-facing at (+18.5, −9.5) mm relative to board centre; SW1 is at y=0. Existing enclosure CAD and illustrations require a cable corridor and switch slot refit before printing.
